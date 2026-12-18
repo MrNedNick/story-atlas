@@ -79,4 +79,4 @@ test/
   fixtures/   sample content used by the tests
 ```
 
-Requires Node 22.12 or newer (see `.nvmrc`).
+Requires Node 22.19 or newer (see `.nvmrc`).
